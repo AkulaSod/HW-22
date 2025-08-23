@@ -1,0 +1,4 @@
+Date and time: 2025-08-23 08:51
+Function name: summator
+Function arguments: 1 2 3 
+Return value: 5
